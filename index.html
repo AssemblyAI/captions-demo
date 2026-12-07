@@ -23,7 +23,9 @@
     <div id="video">
       <video width="854" height="480" controls>
         <source src="./assets/video/video.mp4" type="video/mp4">
+        <track kind="captions" src="./vtt/video.vtt" srclang="en" label="Captions" default>
       </video>
+      <p id="caption-status" role="status">Loading captions...</p>
     </div>
 
     <script type="module" src="./js/index.js" ></script>
